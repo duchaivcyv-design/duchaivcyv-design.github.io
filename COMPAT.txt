@@ -10,16 +10,12 @@ com.dell.promotioncontrol_5.8.69t_rootful_iphoneos-arm.deb | rootful | OK | khon
 com.dell.promotioncontrol_5.8.69t_roothide_iphoneos-arm64e.deb | roothide | WARN | khong co deb ellekit trong debs/ de xac dinh hook
 com.ethxnn88.visibleisland_1.0.0-beta_rootful_iphoneos-arm.deb | rootful | OK | khong phat hien van de
 com.ethxnn88.visibleisland_1.0.0-beta_roothide_iphoneos-arm64e.deb | roothide | WARN | hardcode /var/jb x6 o Library/MobileSubstrate/DynamicLibraries/VisibleIsland.dylib; khong co deb ellekit trong debs/ de xac dinh hook
-com.foxfort.foxforttools_1.4.16_rootful_iphoneos-arm.deb | rootful | WARN | duong dan la /var/lib/ o Library/MobileSubstrate/DynamicLibraries/FoxFortTools.dylib; hardcode /var/jb x2 o Library/MobileSubstrate/DynamicLibraries/FoxFortTools.dylib
-com.foxfort.foxforttools_1.4.16_roothide_iphoneos-arm64e.deb | roothide | WARN | hardcode /var/jb x4 o Library/MobileSubstrate/DynamicLibraries/FoxFortTools.dylib; khong co deb ellekit trong debs/ de xac dinh hook
-com.foxfort.libfoxfortutils_1.4.10_rootful_iphoneos-arm.deb | rootful | WARN | duong dan la /var/lib/ o usr/lib/libfoxfortutils.dylib; hardcode /var/jb x2 o usr/lib/libfoxfortutils.dylib
-com.foxfort.libfoxfortutils_1.4.10_roothide_iphoneos-arm64e.deb | roothide | WARN | hardcode /var/jb x4 o usr/lib/libfoxfortutils.dylib
 com.gpt.alert_9.9.9-5+debug_rootful_iphoneos-arm.deb | rootful | OK | khong phat hien van de
 com.gpt.alert_9.9.9-5+debug_roothide_iphoneos-arm64e.deb | roothide | WARN | hardcode /var/jb x4 o Library/MobileSubstrate/DynamicLibraries/alert.dylib; khong co deb ellekit trong debs/ de xac dinh hook
 com.jb.aodreal_0.0.1_rootful_iphoneos-arm.deb | rootful | OK | khong phat hien van de
 com.jb.aodreal_0.0.1_roothide_iphoneos-arm64e.deb | roothide | WARN | khong co deb ellekit trong debs/ de xac dinh hook; hardcode /var/jb x6 o Library/PreferenceBundles/AODREALPrefs.bundle/AODREALPrefs
-com.korboy.sileo_2.5.7_rootful_iphoneos-arm.deb | rootful | WARN | duong dan la /var/cache/ o Applications/KorboySileo.app/Sileo; duong dan la /var/Liy/ o Applications/KorboySileo.app/Sileo; duong dan la /var/lib/ o Applications/KorboySileo.app/Sileo
-com.korboy.sileo_2.5.7_roothide_iphoneos-arm64e.deb | roothide | WARN | duong dan la /var/Liy/ o Applications/KorboySileo.app/Sileo; duong dan la /var/lib/ o Applications/KorboySileo.app/Sileo; duong dan la /var/cache/ o Applications/KorboySileo.app/Sileo; hardcode /var/jb x7 o Applications/KorboySileo.app/Sileo
+com.korboy.sileo_2.5.7_rootful_iphoneos-arm.deb | rootful | WARN | duong dan la /var/Liy/ o Applications/KorboySileo.app/Sileo; duong dan la /var/cache/ o Applications/KorboySileo.app/Sileo; duong dan la /var/lib/ o Applications/KorboySileo.app/Sileo
+com.korboy.sileo_2.5.7_roothide_iphoneos-arm64e.deb | roothide | WARN | duong dan la /var/lib/ o Applications/KorboySileo.app/Sileo; duong dan la /var/Liy/ o Applications/KorboySileo.app/Sileo; duong dan la /var/cache/ o Applications/KorboySileo.app/Sileo; hardcode /var/jb x7 o Applications/KorboySileo.app/Sileo
 com.ngkhoi.27anim_1.0.0_rootful_iphoneos-arm.deb | rootful | WARN | hardcode /var/jb x2 o Library/PreferenceBundles/27AnimPrefs.bundle/27AnimPrefs
 com.opa334.libsandy_1.1.6-4_rootful_iphoneos-arm.deb | rootful | WARN | hardcode /var/jb x2 o Library/MobileSubstrate/DynamicLibraries/SandyProxy.dylib; hardcode /var/jb x1 o usr/local/libexec/sandyd; hardcode /var/jb x2 o usr/lib/libsandy.dylib
 com.opa334.libsandy_1.1.6-4_roothide_iphoneos-arm64e.deb | roothide | WARN | hardcode /var/jb x2 o Library/MobileSubstrate/DynamicLibraries/SandyProxy.dylib; khong co deb ellekit trong debs/ de xac dinh hook; hardcode /var/jb x1 o usr/local/libexec/sandyd; hardcode /var/jb x2 o usr/lib/libsandy.dylib
@@ -38,7 +34,6 @@ com.tomaszpoliszuk.magsafecontroller_1.1.4_roothide_iphoneos-arm64e.deb | roothi
 com.verback.ytlite_1.12.0_rootful_iphoneos-arm.deb | rootful | OK | khong phat hien van de
 com.verback.ytlite_1.12.0_roothide_iphoneos-arm64e.deb | roothide | OK | khong phat hien van de
 com.wave12.box26_6.0.2_rootful_iphoneos-arm.deb | rootful | OK | khong phat hien van de
-com.wave12.cc27_6.0.6_rootful_iphoneos-arm.deb | rootful | OK | khong phat hien van de
 com.wave12.dynafake_6.0.29_rootful_iphoneos-arm.deb | rootful | OK | khong phat hien van de
 com.wave12.home26_6.0.4_rootful_iphoneos-arm.deb | rootful | OK | khong phat hien van de
 com.wave12.liquidtab_6.0.2-5_rootful_iphoneos-arm.deb | rootful | OK | khong phat hien van de
@@ -51,5 +46,5 @@ com.wave12.suite_6.1.34_roothide_iphoneos-arm64e.deb | roothide | OK | khong pha
 com.wave12.unlockcode_6.0.7_rootful_iphoneos-arm.deb | rootful | OK | khong phat hien van de
 com.wave12.unlockcode_6.0.7_roothide_iphoneos-arm64e.deb | roothide | WARN | hardcode /var/jb x5 o Library/MobileSubstrate/DynamicLibraries/W12-1-unlockcode.dylib; khong co deb ellekit trong debs/ de xac dinh hook; hardcode /var/jb x2 o Library/PreferenceBundles/W12PrefCode.bundle/W12PrefCode
 xyz.cypwn.lastlook_3.4k_roothide_iphoneos-arm64e.deb | roothide | WARN | hardcode /var/jb x2 o Library/MobileSubstrate/DynamicLibraries/LastLookPowercutsActions.dylib; khong co deb ellekit trong debs/ de xac dinh hook; duong dan la /var/lib/ o Library/MobileSubstrate/DynamicLibraries/LastLook.dylib; hardcode /var/jb x36 o Library/MobileSubstrate/DynamicLibraries/LastLook.dylib; khong co deb ellekit trong debs/ de xac dinh hook; hardcode /var/jb x30 o Library/PreferenceBundles/LastLookPrefs.bundle/LastLookPrefs
-xyz.cypwn.sileo_2.5.5-5_rootful_iphoneos-arm.deb | rootful | WARN | duong dan la /var/Liy/ o Applications/Sileo.app/Sileo; duong dan la /var/cache/ o Applications/Sileo.app/Sileo; duong dan la /var/lib/ o Applications/Sileo.app/Sileo
-xyz.cypwn.sileo_2.5.5-5_roothide_iphoneos-arm64e.deb | roothide | WARN | duong dan la /var/cache/ o Applications/Sileo.app/Sileo; duong dan la /var/Liy/ o Applications/Sileo.app/Sileo; duong dan la /var/lib/ o Applications/Sileo.app/Sileo; hardcode /var/jb x6 o Applications/Sileo.app/Sileo
+xyz.cypwn.sileo_2.5.5-5_rootful_iphoneos-arm.deb | rootful | WARN | duong dan la /var/cache/ o Applications/Sileo.app/Sileo; duong dan la /var/Liy/ o Applications/Sileo.app/Sileo; duong dan la /var/lib/ o Applications/Sileo.app/Sileo
+xyz.cypwn.sileo_2.5.5-5_roothide_iphoneos-arm64e.deb | roothide | WARN | duong dan la /var/Liy/ o Applications/Sileo.app/Sileo; duong dan la /var/cache/ o Applications/Sileo.app/Sileo; duong dan la /var/lib/ o Applications/Sileo.app/Sileo; hardcode /var/jb x6 o Applications/Sileo.app/Sileo
