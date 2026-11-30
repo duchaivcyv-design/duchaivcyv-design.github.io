@@ -22,10 +22,10 @@ Maintainer: bazik1337, TaoJB
 Installed-Size: 1820
 Depends: roothide, ellekit, preferenceloader, firmware (>= 11.0)
 Filename: ./debs/com.bazik1337.flashlight18_1.0.2_roothide_iphoneos-arm64e.deb
-Size: 933586
-MD5sum: e1b9ef6a5280ba0b2dec5a689ea6ef63
-SHA1: 1f6099a99730b2aa9a325ea4a62e06cc148e6edd
-SHA256: cf23361f543c54e9495e99cd5568bdaf752b3f16df599c49277dd57c80ef39f6
+Size: 933612
+MD5sum: ac58584ff1438ff3100568a42cb2b935
+SHA1: 1e8aa0ef1ad252dc9124b520f0f90df9622d96cf
+SHA256: 2e03927c0b79db482a4d7e5698477e895c2a5bdaccfba0fd1f67deb2bc340ea0
 Section: Tweaks
 Homepage: https://t.me/ba31k_tweaks
 Description: iOS 18 Dynamic Island flashlight with real beam width control for iPhone 14 Pro and 14 Pro Max on iOS 16. Authors: bazik1337 (Telegram @bazik1337). Channel: https://t.me/ba31k_tweaks
@@ -39,10 +39,10 @@ Maintainer: bazik1337, TaoJB
 Installed-Size: 1820
 Depends: mobilesubstrate, preferenceloader, firmware (>= 11.0)
 Filename: ./debs/com.bazik1337.flashlight18_1.0.2_rootful_iphoneos-arm.deb
-Size: 933612
-MD5sum: 6ad13e0a03676515a322f6c9ca1ce0c7
-SHA1: 3ddef86444019461b9f95704defca9290f9b2598
-SHA256: 34142d21c51a02f7c2d669e27031550ddf425fc484eb76d9b5e0011fc77ce3a1
+Size: 933574
+MD5sum: 4d68523131a59d23d85bd6fa19f92eff
+SHA1: cd059b5901ba13a2c12b337cb12065f1664651fe
+SHA256: f97939be3f7c5d61cf9ee91dabaa7359273a9708fa41cdffd72eb27f1510c19e
 Section: Tweaks
 Homepage: https://t.me/ba31k_tweaks
 Description: iOS 18 Dynamic Island flashlight with real beam width control for iPhone 14 Pro and 14 Pro Max on iOS 16. Authors: bazik1337 (Telegram @bazik1337). Channel: https://t.me/ba31k_tweaks
@@ -58,10 +58,10 @@ Depends: roothide, ellekit, preferenceloader, firmware (>= 11.0)
 Conflicts: com.bazik.codexgenie27, com.bazik.genie27
 Replaces: com.bazik.codexgenie27
 Filename: ./debs/com.bazik1337.ios2627anims_1.5.2_roothide_iphoneos-arm64e.deb
-Size: 47340
-MD5sum: aeeac0dc882fd2de39dbbd0290bee054
-SHA1: f215506355e68ccb43161cf9f65b5ebd7b6a727f
-SHA256: 388d0f2cb470057cd4538ee5d171b92bb67a095559b95e04590dfa9aa62565c9
+Size: 47362
+MD5sum: dd678de9ed9078e3d23ac5756b6f2072
+SHA1: 453877109233a3c2fb936f382e9b8bf683e83eea
+SHA256: f7d4834cdb3c8603ec96d1596b9773741f5f0030228814a4aa87338b678ae3ec
 Section: Tweaks
 Homepage: https://t.me/ba31k_tweaks
 Description: iOS 27 app open/close and Notification Center animations, each switchable in Settings. Authors: bazik1337 (Telegram @bazik1337). Channel: https://t.me/ba31k_tweaks
@@ -97,10 +97,10 @@ Depends: mobilesubstrate, preferenceloader, firmware (>= 11.0)
 Conflicts: com.bazik.codexgenie27, com.bazik.genie27
 Replaces: com.bazik.codexgenie27
 Filename: ./debs/com.bazik1337.ios2627anims_1.5.2_rootful_iphoneos-arm.deb
-Size: 47238
-MD5sum: c0ef0f65b587ea4af4d8fca6c78889af
-SHA1: a0b4e224e4db5ffe69e7c898e3c9177e031c0e47
-SHA256: ffeac4831b7772de9698cb1d070018acd7a731b6c0d01d3c565d19b7320f8377
+Size: 47296
+MD5sum: 0dd8c36d39b7e3e84a3acb7924f59e0e
+SHA1: 0fa90db504c7f3a01b8328245ce98c153be87eca
+SHA256: 830049956f2b260b27fb70d28c6fb1dabdd264f630f627c55617c18e5f58e58e
 Section: Tweaks
 Homepage: https://t.me/ba31k_tweaks
 Description: iOS 27 app open/close and Notification Center animations, each switchable in Settings. Authors: bazik1337 (Telegram @bazik1337). Channel: https://t.me/ba31k_tweaks
@@ -117,10 +117,10 @@ Depends: mobilesubstrate, preferenceloader, firmware (>= 11.0), com.mrgcgamer.li
 Conflicts: com.den.locktouchx, com.bvn.lockscreenbatterymagsafe.r2, com.bvn.lockscreenbatterymagsafe, com.bvn.locktouchx.h2, com.bvn.locktouchx, com.jtisvn.unlockboard, com.bvn.infobattery, com.bvn.infobattery-r2, com.ttt.cccurrentmodule, com.bvn.batteryinfomodule, com.bvn.ccborder15plus, com.jtis.ccbonder16, com.fiore.ccborder, com.p2kdev.ccborder
 Replaces: com.ttt.cccurrentmodule, com.bvn.batteryinfomodule, com.bvn.bvnrecorder, com.bvn.ghostvoice
 Filename: ./debs/com.bvn.ghostboard.rl_7.3.8-9_rootful_iphoneos-arm.deb
-Size: 6238324
-MD5sum: 11be0396515bf638a5be0a77105cc3ac
-SHA1: 46830e116fe6bdc9ceaf82ec1fd64c84b1f9ea38
-SHA256: b6bc2683a2adcde1f3f9c80800636a71fb76e456e5f6f067b00ea8956aa8b57d
+Size: 6238654
+MD5sum: 0adb40d58ded326530d0e28ab38fbf43
+SHA1: bac9158643e390ad07786643ec79bdcf97acf47d
+SHA256: 28c1516532bb34accd59bc5a144c8161d0f697897a2a03fb3a84e4bfdda2c099
 Section: Tweaks
 Description: All In One Tweak
 Author: BVN, JB, TaoJB
@@ -138,10 +138,10 @@ Depends: roothide, ellekit, preferenceloader, firmware (>= 11.0), com.mrgcgamer.
 Conflicts: com.den.locktouchx, com.bvn.lockscreenbatterymagsafe.r2, com.bvn.lockscreenbatterymagsafe, com.bvn.locktouchx.h2, com.bvn.locktouchx, com.jtisvn.unlockboard, com.bvn.infobattery, com.bvn.infobattery-r2, com.ttt.cccurrentmodule, com.bvn.batteryinfomodule, com.bvn.ccborder15plus, com.jtis.ccbonder16, com.fiore.ccborder, com.p2kdev.ccborder
 Replaces: com.ttt.cccurrentmodule, com.bvn.batteryinfomodule, com.bvn.bvnrecorder, com.bvn.ghostvoice
 Filename: ./debs/com.bvn.ghostboard.rl_7.3.8-9_roothide_iphoneos-arm64e.deb
-Size: 6238114
-MD5sum: 9c77e3d5fef1ed909af785086c0fc679
-SHA1: 9d5ed7ec666f5b41554ad3176fbea5b6729369f7
-SHA256: 88ffaf7f9b1489c53703220cd69260e65e40e271b04e20a4ade5ff0c4daaf491
+Size: 6238380
+MD5sum: 9dfd215db77754ae3504059eb3c2fc3f
+SHA1: d9cd1f71c9dcd49fd0e3fafc8cd2840b04ba172d
+SHA256: 43914199469a4c9cdf458c14bf561cf15e605e9a7940231f9580dd7eb25b801e
 Section: Tweaks
 Description: All In One Tweak
 Author: BVN, JB, TaoJB
@@ -178,10 +178,10 @@ Maintainer: Nguyễn Minh Hải, Taojb, TaoJB
 Installed-Size: 1512
 Depends: mobilesubstrate, preferenceloader, firmware (>= 11.0)
 Filename: ./debs/com.dell.promotioncontrol_5.8.69t_rootful_iphoneos-arm.deb
-Size: 883494
-MD5sum: 6fadc0a63fc00bab108f0c63370e6dcd
-SHA1: 0eb215290a86a254057f78453665d140120bfaed
-SHA256: 663256fb14ff7d9887ecaa761d43393c60397d585719d885341c9e9a1a23fdaa
+Size: 883490
+MD5sum: c4b6658487e8f472a775ef1c365f50ba
+SHA1: c7d0ddb0d7814af9704563b67561a28f76d24e7e
+SHA256: 9f87e52847414aaa267910a4b3270552d642afc76ebee21982d6fed34cafbee6
 Section: Tweaks
 Description: Không biết để gì, lên TikTok @nguyenminhhai_2012 để tham khảo. Hỗ trợ iOS 15+.
  ProMotion Control tweak và ứng dụng cấu hình độc lập: hồ sơ theo từng app, điều khiển Hz/FPS,
@@ -217,10 +217,10 @@ Maintainer: Nguyễn Minh Hải, Taojb, TaoJB
 Installed-Size: 1512
 Depends: roothide, ellekit, preferenceloader, firmware (>= 11.0)
 Filename: ./debs/com.dell.promotioncontrol_5.8.69t_roothide_iphoneos-arm64e.deb
-Size: 883756
-MD5sum: e58e3cca7bd1250afd2c2aaed2bed211
-SHA1: 76fdb0db6abd9cdb653ed5a3440a7963b510949b
-SHA256: 31462a7251852af11cec8dfe63c7166bf3386c444c2e07fc54118134116f97d9
+Size: 883754
+MD5sum: f1387b0e38eeb38f61fd9605e0dadb34
+SHA1: 697c9e8ddf693e3cd14f5dbe00aa6ccf3f09b7fa
+SHA256: 49d0410ebd7c8c33dea7e52d0acb86a0ac03949f265cc41f2b6774d8d9272b0e
 Section: Tweaks
 Description: Không biết để gì, lên TikTok @nguyenminhhai_2012 để tham khảo. Hỗ trợ iOS 15+.
  ProMotion Control tweak và ứng dụng cấu hình độc lập: hồ sơ theo từng app, điều khiển Hz/FPS,
@@ -253,10 +253,10 @@ Maintainer: Sleeper2009 ethxnn88, TaoJB
 Installed-Size: 1796
 Depends: roothide, ellekit, preferenceloader, firmware (>= 11.0)
 Filename: ./debs/com.ethxnn88.visibleisland_1.0.0-beta_roothide_iphoneos-arm64e.deb
-Size: 995766
-MD5sum: ff92bd9a0a237acc1b1809bf1d0fe09d
-SHA1: 59e2b326eed552b69a54b63cba46596158acaf97
-SHA256: e3d774f7d636d64fa38c5af57ed58a26899d8bb40798c243ecc55f8e5427cab1
+Size: 995796
+MD5sum: eab5abef5293515408234a093429adc8
+SHA1: b993c1e1ae76d9fb8c6fa57785ece9785f13daf8
+SHA256: 8151f0d06446554abd5f278c9d23df586a872375294f597a3d4d917a30b89a78
 Section: Tweaks
 Description: Bao gồm các tính năng gốc của Visiable Island. Thêm hiệu ứng mở khoá ứng dụng Face ID trên Dynamic Island, hoạt ảnh Face ID ở màn hình khoá, animation đèn pin, animation pin yếu. Hỗ trợ iOS 16.0 – 16.7.x.
 Author: Sleeper2009 ethxnn88, TaoJB
@@ -269,10 +269,10 @@ Maintainer: Sleeper2009 ethxnn88, TaoJB
 Installed-Size: 1796
 Depends: mobilesubstrate, preferenceloader, firmware (>= 11.0)
 Filename: ./debs/com.ethxnn88.visibleisland_1.0.0-beta_rootful_iphoneos-arm.deb
-Size: 995736
-MD5sum: 911102e108245625faf72860dcc22cab
-SHA1: 777b5d5206154feeb846de199e68c4024b4ad3d4
-SHA256: 683ba4dd20747d6eb52868bf7c5b44300b3caac48268feaf136c5cfd587716ba
+Size: 995732
+MD5sum: c89b231f919fdb71f494d2e66df708d3
+SHA1: 577a808d79cce7de95b973674219c4e4c9bee506
+SHA256: ae624adb11661e0c8f59b9af520a9f98982d3a98e6b9b323426a1a0df31c7d65
 Section: Tweaks
 Description: Bao gồm các tính năng gốc của Visiable Island. Thêm hiệu ứng mở khoá ứng dụng Face ID trên Dynamic Island, hoạt ảnh Face ID ở màn hình khoá, animation đèn pin, animation pin yếu. Hỗ trợ iOS 16.0 – 16.7.x.
 Author: Sleeper2009 ethxnn88, TaoJB
@@ -304,10 +304,10 @@ Installed-Size: 25584
 Depends: mobilesubstrate, preferenceloader, firmware (>= 11.0), com.foxfort.foxforttools
 Conflicts: com.p2kdev.vartaman, com.julioverne.autowall, com.spark.freshwall, com.shinvou.wallmart, com.yourepo.cydiageek.lsvibrantclockdate, ru.rj.exiwallhack
 Filename: ./debs/com.foxfort.exiwall_2.1.7-5_rootful_iphoneos-arm.deb
-Size: 23283928
-MD5sum: aaa794fd3c89f6917f42d2db5c0b10cd
-SHA1: 08ca9a7a9634c56fc1d8001ef611f5df22435c38
-SHA256: 2a4c4265c1ee53cd1b2dead8ecc82ea5245dab1e45970d7781f5bb9e6ece3b6a
+Size: 23283714
+MD5sum: 2ed0672493de8a622b3ba944b08053b1
+SHA1: aab66d03af7127a597b2c655bffa6c068f52f6dd
+SHA256: 48e95e3d4e79cf597abeae273aba21bdccad00027232860a7f2dd4bef108996a
 Section: Tweaks
 Description: Depth effect for lockscreen wallpaper (chúng tôi xin quyền được crack tweak exiwall mong ông foxfort sẽ chấp nhận để chúng tôi crack dùng cho roothide, thank you ) Lưu ý yêu cầu tải 2 file foxforttools và libfoxfortutils trước ở trong repo này
 Author: FoxfortMobile, TaoJB
@@ -322,10 +322,10 @@ Installed-Size: 25584
 Depends: roothide, ellekit, preferenceloader, firmware (>= 11.0), com.foxfort.foxforttools
 Conflicts: com.p2kdev.vartaman, com.julioverne.autowall, com.spark.freshwall, com.shinvou.wallmart, com.yourepo.cydiageek.lsvibrantclockdate, ru.rj.exiwallhack
 Filename: ./debs/com.foxfort.exiwall_2.1.7-5_roothide_iphoneos-arm64e.deb
-Size: 23283764
-MD5sum: 172e81b580f337c8e691b86a85f39fe6
-SHA1: b8bc79cac655411ed30c1dc725a4011577721426
-SHA256: fdbbd298e159e65e3baf4a0a28f0e531554d3f330e89abef95e60c31d374e3a0
+Size: 23283656
+MD5sum: 28622def005f1de08864ba450e272234
+SHA1: 8139afe9e167b4fd738f92f91783f55d38c95f71
+SHA256: a3a675a4bd2996b5e211940d4d53d6c2191cd15129bf2d56b4f83ed3af188128
 Section: Tweaks
 Description: Depth effect for lockscreen wallpaper (chúng tôi xin quyền được crack tweak exiwall mong ông foxfort sẽ chấp nhận để chúng tôi crack dùng cho roothide, thank you ) Lưu ý yêu cầu tải 2 file foxforttools và libfoxfortutils trước ở trong repo này
 Author: FoxfortMobile, TaoJB
@@ -339,10 +339,10 @@ Maintainer: me, TaoJB
 Installed-Size: 168
 Depends: roothide, ellekit, preferenceloader, firmware (>= 11.0)
 Filename: ./debs/com.gpt.alert_9.9.9-5+debug_roothide_iphoneos-arm64e.deb
-Size: 3854
-MD5sum: 7579dc830f616498ec7e0bce188deca0
-SHA1: ad31c6334a504a21bd38592e6df047cffa3753e6
-SHA256: ffc76f14df2a269b3510908d45c3a3a37703a4d111d25f01a8fc85b3ee179da9
+Size: 3848
+MD5sum: 70555554302df2c3babf33c4b0e16bdb
+SHA1: 8d2426b2c3ff7ef9d1c2b63f5d97a518d682f7eb
+SHA256: a211017fa9b6fff45f17f0c113eb80cc770d3a6c0d8d6418d53aaec02658230e
 Section: Tweaks
 Description: remove upgrade dialog
 Author: idk, TaoJB
@@ -372,10 +372,10 @@ Maintainer: me, TaoJB
 Installed-Size: 168
 Depends: mobilesubstrate, preferenceloader, firmware (>= 11.0)
 Filename: ./debs/com.gpt.alert_9.9.9-5+debug_rootful_iphoneos-arm.deb
-Size: 3770
-MD5sum: 921446c292f4db6a8e56490f1c47e44e
-SHA1: c99daca296a60e5679fd6bad0eb0031fbc1e34d8
-SHA256: 5be196e6544115f5e3e9758bde36919fbc38d5abf278b79cbc54d0599cc5f512
+Size: 3804
+MD5sum: 311f6b6511ab03d8472fa2b4f62d1b2d
+SHA1: f914fce79eb8e1b350b4699f0eb9eebfe1e46d38
+SHA256: 2106df8e9c87fc2e411c608dd0e1fdb8e617d13937697281d19a7718a254fbd6
 Section: Tweaks
 Description: remove upgrade dialog
 Author: idk, TaoJB
@@ -405,10 +405,10 @@ Maintainer: jb, TaoJB
 Installed-Size: 412
 Depends: mobilesubstrate, preferenceloader, firmware (>= 11.0)
 Filename: ./debs/com.jb.aodreal_0.0.1_rootful_iphoneos-arm.deb
-Size: 26974
-MD5sum: aba5b77cad9ba0b4fa67c1bff28e007e
-SHA1: 1e6c04b94917480693edc4c6daab8e7785ffb7fe
-SHA256: 3f65a7ef164191ffdfbd872e2e67aba13b32edbe21fb9416ccb187f193fb1f2b
+Size: 26976
+MD5sum: f9cd0ad42484f05e361ffaeb16ff362f
+SHA1: e55bae5a5de2d00806519b956b1e59fd409843a3
+SHA256: ed45832f4ce0835ac96a37b7e28597de53d55a01edcc5e1a9aef7cd7669655da
 Section: Tweaks
 Description: Unlock native AOD engine with forced 2-20Hz hardware refresh rate for iPhone 8 - XS Max
 Author: jb, TaoJB
@@ -422,10 +422,10 @@ Maintainer: jb, TaoJB
 Installed-Size: 412
 Depends: roothide, ellekit, preferenceloader, firmware (>= 11.0)
 Filename: ./debs/com.jb.aodreal_0.0.1_roothide_iphoneos-arm64e.deb
-Size: 26962
-MD5sum: 73c878443c37c4c51f9f7002bc3c2ab6
-SHA1: 2b56c2692736af49ec50a5f08d791974d883e935
-SHA256: 7480200f5d004485dff5d9b8c78534b5706da981fe3d93312dfcb554e5c132fe
+Size: 26974
+MD5sum: a7fb8bb0647a828b8b63be394db90571
+SHA1: b9410a379426dcf3f77c6665d14e960cac49afb2
+SHA256: dabe6d44018decf2bf67a7c22a6fa65e3f451fcfac1ca2f0d754c5d3a3fd3a67
 Section: Tweaks
 Description: Unlock native AOD engine with forced 2-20Hz hardware refresh rate for iPhone 8 - XS Max
 Author: jb, TaoJB
@@ -438,10 +438,10 @@ Architecture: iphoneos-arm64e
 Maintainer: Korboy <korboybeats@gmail.com>, TaoJB
 Depends: roothide, ellekit, preferenceloader, firmware (>= 11.0), coreutils, dpkg, apt, libzstd1
 Filename: ./debs/com.korboy.sileo_2.5.7_roothide_iphoneos-arm64e.deb
-Size: 3384010
-MD5sum: 5116881a6a7bdc3064a1cb64e5782e3f
-SHA1: d20a34f8635c93439b5ecbbb24aebb208f3ac7bd
-SHA256: 65b11adffb89cac1ef33e595769caba4b57fb3b7b23b161d6c6df624aca4b27d
+Size: 3383950
+MD5sum: cf57674f3f8ef7bdbc52d6a73776e0c3
+SHA1: c1f8a0200cb460baf001de6535ccff961fe70150
+SHA256: 1f9925f343ab69b8fe0fb98bafff0359f676ef12bef1a3f31ed4f3c535d46c98
 Section: Packaging
 Description: A modern APT package manager frontend.
 Author: Korboy <korboybeats@gmail.com>, Amy While, waruhachi, TaoJB
@@ -476,10 +476,10 @@ Architecture: iphoneos-arm
 Maintainer: Korboy <korboybeats@gmail.com>, TaoJB
 Depends: mobilesubstrate, preferenceloader, firmware (>= 11.0), coreutils, dpkg, apt, libzstd1
 Filename: ./debs/com.korboy.sileo_2.5.7_rootful_iphoneos-arm.deb
-Size: 3383998
-MD5sum: b8463e048e4383ad5bec907a5a85ae0b
-SHA1: ff772ce3e6ea7ea86fa2f4f41f1b177b506bf7c0
-SHA256: 06bcedaa6d56ed7723b3d896218540e2a5a595d4d19fa3d5978620943d55ca51
+Size: 3383924
+MD5sum: 58004751efbe1e77a47a83cccd4ba468
+SHA1: 8f015e81340ba19d33f089887b6d72f70c722d67
+SHA256: 217ea35a40f87e134c30f01c4c0656167d51e0d3b984e144a22fe418ecd08cd0
 Section: Packaging
 Description: A modern APT package manager frontend.
 Author: Korboy <korboybeats@gmail.com>, Amy While, waruhachi, TaoJB
@@ -512,10 +512,10 @@ Maintainer: ngkhoi, TaoJB
 Installed-Size: 640
 Depends: mobilesubstrate, preferenceloader, firmware (>= 11.0)
 Filename: ./debs/com.ngkhoi.27anim_1.0.0_rootful_iphoneos-arm.deb
-Size: 109608
-MD5sum: 0b81767ed887f0a642e82a656f5621a7
-SHA1: 08aafb7c2c37cc37023338c11f11ae468ae5acd8
-SHA256: 9aa18b8d1fa62c0da733494ef1368d30d38f4767b14ce0c6915240149a6cc555
+Size: 109618
+MD5sum: bcfaf2bb93bf321f2853a93c3d98d029
+SHA1: b2d5e7d7c147f256981033c0ebd11a0dbb9d8fe7
+SHA256: adda1112475075bbc9aaca7f0ce86c035048e4fb89363021396c28b531fb514a
 Section: Tweaks
 Description: Modern fluid iOS 27 style app opening and closing mesh animations.
 Author: ngkhoi, TaoJB
@@ -528,10 +528,10 @@ Maintainer: ngkhoi, TaoJB
 Installed-Size: 640
 Depends: roothide, ellekit, preferenceloader, firmware (>= 11.0)
 Filename: ./debs/com.ngkhoi.27anim_1.0.0_roothide_iphoneos-arm64e.deb
-Size: 109616
-MD5sum: cd1edcc87fe81e4d80fc6ff3abe351f7
-SHA1: 0dd85979c5ed28f71e1ffcb57f66f5185d7bda16
-SHA256: 970065f213ac1b8248867034f3d3502c9a27f7b4bbd9dce306e51436ffa1280b
+Size: 109608
+MD5sum: 2769c61ed5127b08627bf437448e3634
+SHA1: 118668eaaf3d0410d5d9d208127a7ed3bea90fda
+SHA256: 7798a566539a1c3d7029681fec6a26022af5e8a94cabd82663b32fa11ac57faf
 Section: Tweaks
 Description: Modern fluid iOS 27 style app opening and closing mesh animations.
 Author: ngkhoi, TaoJB
@@ -545,10 +545,10 @@ Installed-Size: 416
 Depends: roothide, ellekit, preferenceloader, firmware (>= 11.0)
 Conflicts: ws.hbang.stopcrashingpls (<= 1.0.2)
 Filename: ./debs/com.opa334.libsandy_1.1.6-4_roothide_iphoneos-arm64e.deb
-Size: 19652
-MD5sum: 64dbbf10a02c94ec25e58fe06d09af87
-SHA1: ae970a2ba8ff39209fdf1a932cf2e6e996196c67
-SHA256: d87e9c9bc98a9384ac0b5a71bc3f8af2f90f87b44049052735bd9977d89af1fd
+Size: 19650
+MD5sum: c4ba18d63c5e8cff06974dd3a4cd3b57
+SHA1: 5cdb5f761d31f2c2999707049540f2bc0e66a68d
+SHA256: f126ef10cb40ebc0416af3cc71ad5cad1649ee6b69826d4b5f9227428cc942bb
 Section: System
 Homepage: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=libsandyDp
 Description: Securely extend the sandbox of system processes and user applications
@@ -567,10 +567,10 @@ Installed-Size: 416
 Depends: mobilesubstrate, preferenceloader, firmware (>= 11.0)
 Conflicts: ws.hbang.stopcrashingpls (<= 1.0.2)
 Filename: ./debs/com.opa334.libsandy_1.1.6-4_rootful_iphoneos-arm.deb
-Size: 19556
-MD5sum: 4df85d2aa8ba5cc942bb1f9a7721fb8a
-SHA1: e4088dc0cf3b5812c977479475244f46e550a56f
-SHA256: ea9da2852b0e449575cda483ce1986385db0266871da61681c123a159d5cfba9
+Size: 19560
+MD5sum: fce7f8f32382acd48d9a332e2ae2694b
+SHA1: a21ca96018c8e677fb6499a11b83e9b74e0f76c0
+SHA256: c1b211202458007410be0ccf252cc800cf1e7b70340af3997c3b87c03e171bf5
 Section: System
 Homepage: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=libsandyDp
 Description: Securely extend the sandbox of system processes and user applications
@@ -610,10 +610,10 @@ Maintainer: PoomSmart, JB, TaoJB
 Installed-Size: 88
 Depends: mobilesubstrate, preferenceloader, firmware (>= 11.0), cy+cpu.arm64
 Filename: ./debs/com.ps.livetextenabler_1.3.1-5_rootful_iphoneos-arm.deb
-Size: 4108
-MD5sum: a94ab7b4fb8a86d07ab6e5d08ebca116
-SHA1: 0a5141371c2566448a81b24ba2cf987f6fafa4aa
-SHA256: c8a93d5611a1cf7a70182025f439148160ca29262dffbe632b0f85d52a7761fa
+Size: 4120
+MD5sum: 0ee72cbc7d5ca0e91ccd2e2cd5b791fa
+SHA1: ad4fccfd942335549a78bda396d39eecc93694ed
+SHA256: 8660489eba2a9a82aeec28982765c9bc8f777c27d66c35a85a0d73b83cec7d4d
 Section: Tweaks
 Description: Enable Live Text on unsupported iOS 15+ devices ( Có lẽ có thể sẽ không còn bản cập nhật nào nữa duy nhất 1.3.1-5 )
 Author: PoomSmart, JB, TaoJB
@@ -646,10 +646,10 @@ Maintainer: PoomSmart, JB, TaoJB
 Installed-Size: 88
 Depends: roothide, ellekit, preferenceloader, firmware (>= 11.0), cy+cpu.arm64
 Filename: ./debs/com.ps.livetextenabler_1.3.1-5_roothide_iphoneos-arm64e.deb
-Size: 4148
-MD5sum: d5734f8d92283f507956bfac04cdcb5d
-SHA1: b111063feb0b62cce5bc2b56aa6962a883a18dd6
-SHA256: 943c9a1c9ab685131f27625df2c35ffd0234ec1622ac60a842f09c4c770758c1
+Size: 4138
+MD5sum: d82dd13461685063b987b9b5a7a0a5fa
+SHA1: e2e99c47d842234cc9eb48c6b5d245e9b0835045
+SHA256: 91467a64b9b6d1f4c3a74cb74f63ca00eb42da8b99ef115f201faedd539366cf
 Section: Tweaks
 Description: Enable Live Text on unsupported iOS 15+ devices ( Có lẽ có thể sẽ không còn bản cập nhật nào nữa duy nhất 1.3.1-5 )
 Author: PoomSmart, JB, TaoJB
@@ -657,16 +657,64 @@ Depiction: https://poomsmart.github.io/repo/depictions/livetextenabler.html
 Name: Live Text Enabler (one) (Roothide)
 Sileodepiction: https://poomsmart.github.io/repo/sileodepictions/livetextenabler.json
 
+Package: com.puc.battle27
+Version: 1.9.0
+Architecture: iphoneos-arm
+Maintainer: PUC, TaoJB
+Installed-Size: 228
+Depends: mobilesubstrate, preferenceloader, firmware (>= 11.0)
+Filename: ./debs/com.puc.battle27_1.9.0_rootful_iphoneos-arm.deb
+Size: 147212
+MD5sum: 70f08474131dbb8eb336fe24b933b7b6
+SHA1: 00db3549f97a9f71a60c5eb519cc470795a03456
+SHA256: 5de3198cb4a9e258affd3d0de90640d9d5e9f126234856174dd40ebdbeff2792
+Section: Tweaks
+Description: iOS 15 / iOS 26 style battery, signal and Wi-Fi icons (charging bolt, low power yellow, low battery red) for iOS 12, with a Settings page ( gay )
+Author: PUC, TaoJB
+Name: Battle27 Gay (Rootful)
+
+Package: com.puc.battle27
+Version: 1.9.0
+Architecture: iphoneos-arm64e
+Maintainer: PUC, TaoJB
+Installed-Size: 228
+Depends: roothide, ellekit, preferenceloader, firmware (>= 11.0)
+Filename: ./debs/com.puc.battle27_1.9.0_roothide_iphoneos-arm64e.deb
+Size: 147270
+MD5sum: c3bd679b56cfe0a0febfec14921465de
+SHA1: e54b843165378395068dcc885f878d9c43657d9f
+SHA256: b0f9776505724252888a0fe32b8c0ae2fe58b3c5bbef096a8a08c0632e17369b
+Section: Tweaks
+Description: iOS 15 / iOS 26 style battery, signal and Wi-Fi icons (charging bolt, low power yellow, low battery red) for iOS 12, with a Settings page ( gay )
+Author: PUC, TaoJB
+Name: Battle27 Gay (Roothide)
+
+Package: com.puc.battle27
+Version: 1.9.0
+Architecture: iphoneos-arm64
+Maintainer: PUC
+Installed-Size: 228
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 12.0), preferenceloader
+Filename: ./debs/com.puc.battle27_1.9.0_iphoneos-arm64_1_.deb
+Size: 144696
+MD5sum: f9a1528d9503bc9a5b981a89dd093a54
+SHA1: 48d43f103983a2ba865c525e02ddd8114c0d0011
+SHA256: bd978adaa4e56c7d1f80c9c928286ffa7f2789d8d90fe9b03d1598eee45eca79
+Section: Tweaks
+Description: iOS 15 / iOS 26 style battery, signal and Wi-Fi icons (charging bolt, low power yellow, low battery red) for iOS 12, with a Settings page ( gay )
+Author: PUC
+Name: Battle27 Gay
+
 Package: com.puc.claudemini
 Version: 0.7.2
 Architecture: iphoneos-arm
 Maintainer: puc <puc@users.noreply.github.com>, TaoJB
 Depends: mobilesubstrate, preferenceloader, firmware (>= 11.0)
 Filename: ./debs/com.puc.claudemini_0.7.2_rootful_iphoneos-arm.deb
-Size: 1772372
-MD5sum: 82123f34864c6394cebaf35d4de21c9f
-SHA1: e17aba17e89de0a343970116e15b7952562658f2
-SHA256: 9e897b94af71752cc566354ca402fec8ea1a6820fad3b47c4b7821b718a0011f
+Size: 1772340
+MD5sum: 6338be9dbce65992f1b5dcf0145e389e
+SHA1: 54fca7f501ad83e5ea66113e63c6213ba50f7eac
+SHA256: f1ff87276ef3eaf303263c03d0290320c7540ca224e3dec44439242b9798e67b
 Section: Utilities
 Description: Lightweight Gemini and Claude AI chat client for iOS 12+ (rootful) with skins, dark mode, chat wallpapers and alternate app icons. Bring your own API key.
 Author: puc <puc@users.noreply.github.com>, TaoJB
@@ -679,10 +727,10 @@ Architecture: iphoneos-arm64e
 Maintainer: puc <puc@users.noreply.github.com>, TaoJB
 Depends: roothide, ellekit, preferenceloader, firmware (>= 11.0)
 Filename: ./debs/com.puc.claudemini_0.7.2_roothide_iphoneos-arm64e.deb
-Size: 1772472
-MD5sum: 94831d97c4418935a44f6cfb3f283dd3
-SHA1: 46bf60f2a7eedd2093769b967520e15893f2acfc
-SHA256: 10bc752107fb5aa9f9c473a1cf96ad3ea32fcca874137fd098020640f6c733ed
+Size: 1772436
+MD5sum: 935bda9a8e7626541974b5d5c977cbcf
+SHA1: fde044452ef94d116490b4678a73ecd9dd6e21b0
+SHA256: fa502f6d93eb4dba7225a6af4c0049cbf715fcb523c803cd982c3422b4c55308
 Section: Utilities
 Description: Lightweight Gemini and Claude AI chat client for iOS 12+ (rootful) with skins, dark mode, chat wallpapers and alternate app icons. Bring your own API key.
 Author: puc <puc@users.noreply.github.com>, TaoJB
@@ -727,10 +775,10 @@ Architecture: iphoneos-arm
 Maintainer: puc <puc@users.noreply.github.com>, TaoJB
 Depends: mobilesubstrate, preferenceloader, firmware (>= 11.0)
 Filename: ./debs/com.puc.mochyios_0.8.5_rootful_iphoneos-arm.deb
-Size: 1152778
-MD5sum: ee137fa231a6e148de11ef14d853befd
-SHA1: 98482c869f6f5fc7d06a9e8b8e35837fd09e0406
-SHA256: abd1a972e7e15a670cbc8d9a7089b9613f6f0a20403f9768de6a95407ac594e6
+Size: 1152772
+MD5sum: 171570bfd4f07f3de084d99362d9ac09
+SHA1: fcb7156b3c437a432d5840f98c41ed4c14a70461
+SHA256: f418875fa3a5047d401953bb2e87faef07f01189f86eca479555532fe6063469
 Section: Utilities
 Description: Music player for iOS 12+ (rootful), a Swift port of Mochy Music. Search and stream from YouTube Music, background playback and lock screen controls.
 Author: puc <puc@users.noreply.github.com>, TaoJB
@@ -743,10 +791,10 @@ Architecture: iphoneos-arm64e
 Maintainer: puc <puc@users.noreply.github.com>, TaoJB
 Depends: roothide, ellekit, preferenceloader, firmware (>= 11.0)
 Filename: ./debs/com.puc.mochyios_0.8.5_roothide_iphoneos-arm64e.deb
-Size: 1152840
-MD5sum: 95c0486c85ddb75b9eb7abf5219243e5
-SHA1: 120c1d855a6ca7fe8608d0c8caf6815ea001ff69
-SHA256: a90b3ae8cd434b26fc9f01caa636c12c0e136af89e1edfd8ac7eec477fa733ba
+Size: 1152854
+MD5sum: 98f0ef66b73236c474ecf221fd464fd2
+SHA1: c2e6c4e29a46dcfa54ab19af37b7e082396264c2
+SHA256: 90b602f950791e24e027444bea4c10dd5dc604ad6fd0b9ee194c4626fcc9d7a7
 Section: Utilities
 Description: Music player for iOS 12+ (rootful), a Swift port of Mochy Music. Search and stream from YouTube Music, background playback and lock screen controls.
 Author: puc <puc@users.noreply.github.com>, TaoJB
@@ -760,10 +808,10 @@ Maintainer: Seko, TaoJB
 Installed-Size: 732
 Depends: mobilesubstrate, preferenceloader, firmware (>= 11.0), dylv.liquidass
 Filename: ./debs/com.seko.cc18liquidglass_1.0.2-6+debug_rootful_iphoneos-arm.deb
-Size: 155490
-MD5sum: eaaa572244080e1cd4be4ff022726773
-SHA1: dc35b89d3dc22e75b5a85f098e02725a9cee46d8
-SHA256: 9ff86a1da44554cebb7e0005797fa7ad1f6ec0a50ec408a0a0dded2a5f6e0bb6
+Size: 155470
+MD5sum: 590493b9ca31d4d460679537ee68be13
+SHA1: 9e6a71f24d1cd255e62049b20d33651a372a8b61
+SHA256: cfb45df47c8388d4460b3a354912198a7b9eb96c905eaabf56dcd3f2c19ea82f
 Section: Tweaks
 Description: Tích hợp công cụ kết xuất Liquid (Gl)ass cho bản tái tạo Trung tâm điều khiển iOS 18 (⁠CC18LiquidGlass⁠)
 Author: Seko, TaoJB
@@ -776,10 +824,10 @@ Maintainer: Seko, TaoJB
 Installed-Size: 732
 Depends: roothide, ellekit, preferenceloader, firmware (>= 11.0), dylv.liquidass
 Filename: ./debs/com.seko.cc18liquidglass_1.0.2-6+debug_roothide_iphoneos-arm64e.deb
-Size: 155518
-MD5sum: 2ab6272fe01aef628fcc718135d4b5c0
-SHA1: e37404a357e7df9dc04002684c4ff0e243706a15
-SHA256: 50b4c64a1dacf95f2db7060a145105b9fd6392bb18a964111ab0d8e9fa5c3a73
+Size: 155482
+MD5sum: e15851ca0df5a5620a4cd1757d337d16
+SHA1: 641f2f4e0c2d94df6afcc0e4c4029e7bdd9b2d54
+SHA256: 53aa38f59a9520a8a38e1c29157ba5f85b2c61ca53d368b1096a7fde8c840ac8
 Section: Tweaks
 Description: Tích hợp công cụ kết xuất Liquid (Gl)ass cho bản tái tạo Trung tâm điều khiển iOS 18 (⁠CC18LiquidGlass⁠)
 Author: Seko, TaoJB
@@ -808,10 +856,10 @@ Maintainer: TaoJB
 Installed-Size: 664
 Depends: roothide, ellekit, preferenceloader, firmware (>= 11.0)
 Filename: ./debs/com.taojb.fgotw60fps_1.2.0~1b_roothide_iphoneos-arm64e.deb
-Size: 99798
-MD5sum: 6ee5449fcdd10e65e0b7d1d21e750266
-SHA1: 7889b922f91f244040049dc7f38336e4c2d4c067
-SHA256: 4903461ca08d064bbde7ca2a3096c1dbb915c52f57c1434e2257f28353e71643
+Size: 99788
+MD5sum: d2788a259a71ea5630f63efbda2deb9e
+SHA1: b2dc8b55cb027375ac1fdc1674fcd828f2b5fe06
+SHA256: b5a22030233e6b365f4aadf5a777390421c9a45b96ca96a21f742b98fc1b7383
 Section: Tweaks
 Description: Tweak ép xung FPS từ 30 đến 240 cho toàn bộ ứng dụng và game. Tự động áp dụng cho mọi app tải từ App Store, hỗ trợ hoàn hảo cho môi trường Rootless và RootHide.
 Author: TaoJB (fork of brend0n)
@@ -826,10 +874,10 @@ Maintainer: TaoJB
 Installed-Size: 664
 Depends: mobilesubstrate, preferenceloader, firmware (>= 11.0)
 Filename: ./debs/com.taojb.fgotw60fps_1.2.0~1b_rootful_iphoneos-arm.deb
-Size: 99760
-MD5sum: 506109fc8031148d1868da139f496525
-SHA1: 3c1f0ceb10480bcbe9d9788a03783ebcf5c19972
-SHA256: 2595dd48f3923c51ed6387ab113ac6d1433172892a76db98f32eedeaa6a73d80
+Size: 99764
+MD5sum: 233a6e27d3708a41ca2008f95ac7d9a5
+SHA1: ca36aeacb4fff710d7c6c87ca22f37846d06d6be
+SHA256: 497aafac202b560036397e4fa539de6167c1f27f70d7fd066a5c6ad562fd840e
 Section: Tweaks
 Description: Tweak ép xung FPS từ 30 đến 240 cho toàn bộ ứng dụng và game. Tự động áp dụng cho mọi app tải từ App Store, hỗ trợ hoàn hảo cho môi trường Rootless và RootHide.
 Author: TaoJB (fork of brend0n)
@@ -864,10 +912,10 @@ Conflicts: com.tomaszpoliszuk.lockscreenbatterymagsafe
 Replaces: com.tomaszpoliszuk.lockscreenbatterymagsafe
 Provides: com.tomaszpoliszuk.lockscreenbatterymagsafe
 Filename: ./debs/com.tomaszpoliszuk.magsafecontroller_1.1.4_rootful_iphoneos-arm.deb
-Size: 95530
-MD5sum: 8d4d3843140ae8f52ed55bc5a9eea2d1
-SHA1: 0928da2b21dce2221b8bcd2e580e15e28e3b964b
-SHA256: 5c492518352a38d1e1ac4583e38de906bb4b10b522a8e1a06fde6e12b38722fe
+Size: 95526
+MD5sum: 5a8b582ad6ca8ef7c3e67886d1e5fb91
+SHA1: e0ed07c19c1b2d52b6ac9d823f259b7f0352119b
+SHA256: 4b22a12b9c0dcf74e1236b1c2125f619d81b644cac04c0c2dc7c8f7c3978a467
 Section: Tweaks
 Description: Animation sạc pin magsafe
 Tag: purpose::extension
@@ -902,10 +950,10 @@ Conflicts: com.tomaszpoliszuk.lockscreenbatterymagsafe
 Replaces: com.tomaszpoliszuk.lockscreenbatterymagsafe
 Provides: com.tomaszpoliszuk.lockscreenbatterymagsafe
 Filename: ./debs/com.tomaszpoliszuk.magsafecontroller_1.1.4_roothide_iphoneos-arm64e.deb
-Size: 95598
-MD5sum: 42e0d5fce73594b8b1813c01d1acaddd
-SHA1: 36126549b68127f9dbb99ed752105b8aec954613
-SHA256: 45f6eb2126c3448297c5726f13192c07f9e59e92b5a4373647349e3741ad914c
+Size: 95622
+MD5sum: fd385f353bc22f6cc33f4a3d44985985
+SHA1: 59b9586eead1693c19f1bff380e1b617c3e049bd
+SHA256: 3f2e02124d798585ad5402a5e8417c89d0ae06983311e54481566f19381c01bc
 Section: Tweaks
 Description: Animation sạc pin magsafe
 Tag: purpose::extension
@@ -940,10 +988,10 @@ Maintainer: verback2308, TaoJB
 Installed-Size: 18888
 Depends: roothide, ellekit, preferenceloader, firmware (>= 11.0)
 Filename: ./debs/com.verback.ytlite_1.12.0_roothide_iphoneos-arm64e.deb
-Size: 5191138
-MD5sum: 883cfb667db496a112d9936aeb43c83c
-SHA1: 6fbfa4e589591d7ac614d7f49d7213c2b6590744
-SHA256: e46bbf03454d63159cd280a40423caadc0274c24f3f1e587174afe1ae12cce0a
+Size: 5191204
+MD5sum: a770acd07966b23f4463a5bf64ca986f
+SHA1: b38811ee4c0e331d79b33a30621e74c0fb791f57
+SHA256: 33528f7ea2bba6755b45b1fec8692a77bbac1929e20475a68094f251276d3bb5
 Section: Applications
 Priority: optional
 Homepage: https://github.com/verback2308/ytlite
@@ -961,10 +1009,10 @@ Maintainer: verback2308, TaoJB
 Installed-Size: 18888
 Depends: mobilesubstrate, preferenceloader, firmware (>= 11.0)
 Filename: ./debs/com.verback.ytlite_1.12.0_rootful_iphoneos-arm.deb
-Size: 5191058
-MD5sum: b29c769ba826519b32ac24429bc914be
-SHA1: d65af13556ce4e774efaa0bd230fc7896bf1d69d
-SHA256: a902acfd43155c22266292740db595396b0d17562c08c4d5f7380426e0e32808
+Size: 5191142
+MD5sum: c54556ed9145a24b5f30daf691f7cf17
+SHA1: e5a6a0d1f6486074d897c698087b8676ed260580
+SHA256: 0a5e974b2d940789f6b00d9fffa61fd4ed4ad82ca780cb3962785c8839faa8ce
 Section: Applications
 Priority: optional
 Homepage: https://github.com/verback2308/ytlite
@@ -982,10 +1030,10 @@ Maintainer: PucPucPuc, TaoJB
 Depends: roothide, ellekit, preferenceloader, firmware (>= 11.0)
 Suggests: preferenceloader
 Filename: ./debs/com.wave12.box26_6.0.2_roothide_iphoneos-arm64e.deb
-Size: 190236
-MD5sum: c308b61aa89995f37f1680c8c7c77747
-SHA1: 2aa6dae47017d8d8e48b9578b73e375b087fa777
-SHA256: 6c3b388ff5788c9577169d6c4720902fc321270564e20fcafb9f21c0fa715666
+Size: 190264
+MD5sum: 975ea7ecce52fa07f2168b13242f4ebb
+SHA1: 021ea2e479e1505f5f9dd1fcb613d9b366ddacdf
+SHA256: 5fdcd01b537d721006d78a3171ac837d3c5d0050534b85c561d4f6b119c52fc1
 Section: Tweaks
 Description: Hộp thoại thông báo iOS 26
 Author: PucPucPuc, TaoJB
@@ -1000,10 +1048,10 @@ Maintainer: PucPucPuc, TaoJB
 Depends: mobilesubstrate, preferenceloader, firmware (>= 11.0)
 Suggests: preferenceloader
 Filename: ./debs/com.wave12.box26_6.0.2_rootful_iphoneos-arm.deb
-Size: 190164
-MD5sum: 44c26153ea730f6c2b0b9c8c777b4744
-SHA1: 92d94eb644511be67083a708f31c1adca720c650
-SHA256: 404cb1ab0ee01d3c1aae257b2e6054ead80dc2aba93003fe8fd74b8048e1ff51
+Size: 190186
+MD5sum: b4bb2e29debda12fab86b281444d0a12
+SHA1: 422de1770c373cc5267b3ff1bab6afb67cdad7f7
+SHA256: 48d1d6e91d5dc3053e32f508ebd16ee22421ee78a87f901e2bedf15164ba51ec
 Section: Tweaks
 Description: Hộp thoại thông báo iOS 26
 Author: PucPucPuc, TaoJB
@@ -1054,10 +1102,10 @@ Maintainer: PucPucPuc, TaoJB
 Depends: mobilesubstrate, preferenceloader, firmware (>= 11.0)
 Suggests: preferenceloader
 Filename: ./debs/com.wave12.cc27_6.0.6_rootful_iphoneos-arm.deb
-Size: 212378
-MD5sum: 8a3c750206490bbe1b75fa690c3d73e1
-SHA1: 2a95988be26466df0c45eccc728542edc9ef823d
-SHA256: 4c3af44ee200f1643dab3c75ed68e886ff87fc02e57b8c5827ccab32d78ba193
+Size: 212372
+MD5sum: 87d19815692a95fb82020586e6537f4a
+SHA1: 3ef7ed9627d54a874c93f0bf103760e3c44263d4
+SHA256: f1750601f192e0daf38a9e498ad3f82fad10bf5a50c08e8498c7b112ddb94b20
 Section: Tweaks
 Description: Control Center viền glass iOS 26
 Author: PucPucPuc, TaoJB
@@ -1072,10 +1120,10 @@ Maintainer: PucPucPuc, TaoJB
 Depends: roothide, ellekit, preferenceloader, firmware (>= 11.0)
 Suggests: preferenceloader
 Filename: ./debs/com.wave12.cc27_6.0.6_roothide_iphoneos-arm64e.deb
-Size: 212484
-MD5sum: 7fb22c8691a3f31146bbd6afff8f381a
-SHA1: fcbc38003f116644c303de5776421f009f2b9130
-SHA256: ed1de25dcf833d34b35dae5ec26f680d52224a127857c967fbc1b274a09db7a5
+Size: 212468
+MD5sum: 42b08ffa3cefdf1e72b348a1f9221277
+SHA1: b08712f97250d3e247ccdcb7639209dde4605706
+SHA256: 33100681cdcfb625a4dba3abb56bb44b2c5028dcc90b88cc16307317b616946f
 Section: Tweaks
 Description: Control Center viền glass iOS 26
 Author: PucPucPuc, TaoJB
@@ -1109,10 +1157,10 @@ Maintainer: PucPucPuc, TaoJB
 Depends: mobilesubstrate, preferenceloader, firmware (>= 11.0)
 Suggests: preferenceloader
 Filename: ./debs/com.wave12.dynafake_6.0.29_rootful_iphoneos-arm.deb
-Size: 233258
-MD5sum: 3b415d89b138e2f304e98e3e40ae3d40
-SHA1: c26021dbf5c157c2f08cdad32798667028d7e2e5
-SHA256: 432b217b40ad24210fe4bf19d6ac26e3fcdc759beb2fda7cfeef92ad29205e43
+Size: 233230
+MD5sum: f31c5df3656c4e5483401fc432e38d39
+SHA1: ebb65b86c67fa94910beb6cda80911856d746130
+SHA256: be67033ab677dccefaa74295b716737fde50b3e050a6f4275035bfa9458150e5
 Section: Tweaks
 Description: Dynamic Island ảo
  Hiện hẹn giờ, nhạc, cuộc gọi, âm lượng, pin... trên đảo. Có hiệu ứng Face ID khi mở khóa.
@@ -1128,10 +1176,10 @@ Maintainer: PucPucPuc, TaoJB
 Depends: roothide, ellekit, preferenceloader, firmware (>= 11.0)
 Suggests: preferenceloader
 Filename: ./debs/com.wave12.dynafake_6.0.29_roothide_iphoneos-arm64e.deb
-Size: 233310
-MD5sum: d1514219fe3d6ad5cb90fd206a5f178b
-SHA1: bde1b346fd5a0489bc313e6fc980e6391143baa1
-SHA256: ecf38a3c8c3ec4b6381b2a6eb2067951b2564c68d2b05471c2d2315ae429e637
+Size: 233322
+MD5sum: 34517763295472da4583fa89c54f3838
+SHA1: b0944e76198ee7c814e2b670c9e215640bfc5ee3
+SHA256: 2d00f1057f51eb93f97462615ccf4054476c86543e1191fa985666fdfaffedc8
 Section: Tweaks
 Description: Dynamic Island ảo
  Hiện hẹn giờ, nhạc, cuộc gọi, âm lượng, pin... trên đảo. Có hiệu ứng Face ID khi mở khóa.
@@ -1165,10 +1213,10 @@ Maintainer: PucPucPuc, TaoJB
 Depends: mobilesubstrate, preferenceloader, firmware (>= 11.0)
 Suggests: preferenceloader
 Filename: ./debs/com.wave12.home26_6.0.4_rootful_iphoneos-arm.deb
-Size: 27456292
-MD5sum: 0b31bcc842ca768a8ca0157b13c08abc
-SHA1: 7fe48caba3897b0cab00a43de96239094af33ecf
-SHA256: e0a376f187015f076aa93b53cc50642bbdde32374655641b0b15775f509051d4
+Size: 27456294
+MD5sum: 698a885d75253d32f9b88488b5fe982c
+SHA1: 6a77d2acde21f683e1bd466ed8b12ce7d20302b8
+SHA256: 8f2723974785fb6b2c4519bed578d7f52700322bd5825144bede2291ece25195
 Section: Tweaks
 Description: Tùy chỉnh màn hình chính giống iOS 26/27
 Author: PucPucPuc, TaoJB
@@ -1183,10 +1231,10 @@ Maintainer: PucPucPuc, TaoJB
 Depends: roothide, ellekit, preferenceloader, firmware (>= 11.0)
 Suggests: preferenceloader
 Filename: ./debs/com.wave12.home26_6.0.4_roothide_iphoneos-arm64e.deb
-Size: 27456392
-MD5sum: 445a17c0959b88a7e201e9027de9475e
-SHA1: 0a53f2ec399960472b61180ad5ea51d205745e79
-SHA256: 9b0f8fbe704575d7988681ed70d9877b9237bc3b2814aa3620e121996c5bddd1
+Size: 27456386
+MD5sum: abfcbc4496172c230980f120e62f018d
+SHA1: 0a294fec8fef8e92ef403c1f74e8703d48ef0460
+SHA256: 0cf168111e7a17a45f0bc3287bb491a666f5878ab932c94672168b06c3fba45d
 Section: Tweaks
 Description: Tùy chỉnh màn hình chính giống iOS 26/27
 Author: PucPucPuc, TaoJB
@@ -1219,10 +1267,10 @@ Maintainer: PucPucPuc, TaoJB
 Depends: mobilesubstrate, preferenceloader, firmware (>= 11.0)
 Suggests: preferenceloader
 Filename: ./debs/com.wave12.liquidtab_6.0.2_rootful_iphoneos-arm.deb
-Size: 209480
-MD5sum: 23fec8814562144264618f09f6a0c8db
-SHA1: be2bd9418ee5bf06e9260833c36915acf8ef5bf4
-SHA256: 4695f9057d18230628fd8541e06d19137a60f3a4419ef57ae969ca3fc306dce0
+Size: 209476
+MD5sum: a4903989eceb00fe9d52111f76555234
+SHA1: 14d8dba85fe3597066b28773ca616819cf1d7547
+SHA256: c57d7ae25218782badcbc25be867ad6a33fcbea1f6fc4143669de69b47dc4d85
 Section: Tweaks
 Description: Tab bar iOS 26
 Author: PucPucPuc, TaoJB
@@ -1237,10 +1285,10 @@ Maintainer: PucPucPuc, TaoJB
 Depends: roothide, ellekit, preferenceloader, firmware (>= 11.0)
 Suggests: preferenceloader
 Filename: ./debs/com.wave12.liquidtab_6.0.2_roothide_iphoneos-arm64e.deb
-Size: 209570
-MD5sum: 638128e75a89b271a8e0f5dda551bf96
-SHA1: f6c9f54100f977999c371cb40e7e686630c01867
-SHA256: 784cb7bfe757e867f9838fd66a8bb3f1abf6cf3554d6704070aa08622b5110c0
+Size: 209542
+MD5sum: 5a326da8bd8b39dd627eb6d8703523aa
+SHA1: 5ae0d16bdc0a1e3dae1f185d059fd605cdc7e6cf
+SHA256: e49597843964c0820bdf4102bdbc072bda4d3ba219894c00bb4d2cd04a905d51
 Section: Tweaks
 Description: Tab bar iOS 26
 Author: PucPucPuc, TaoJB
@@ -1255,10 +1303,10 @@ Maintainer: PucPucPuc, JB, TaoJB
 Depends: mobilesubstrate, preferenceloader, firmware (>= 11.0)
 Suggests: preferenceloader
 Filename: ./debs/com.wave12.liquidtab_6.0.2-5_rootful_iphoneos-arm.deb
-Size: 209614
-MD5sum: 635811bf1495c09d10aa985335c34e7f
-SHA1: ea4748cb4d08d99548433207814400255a2a09d7
-SHA256: 260cb46df0fe21c8ccbd9365cf0a70179d71a310ab67a6d6d3323dabd93b691e
+Size: 209604
+MD5sum: 07b6cdb22bbebf5b2d883c15a0db670d
+SHA1: b01e1e5eff7f4614281f5cfcf82284bba1d99f1f
+SHA256: 2d3bb147da274a1f8fa897ee8729ed340a6bff3e19fc027388ee8d2f876cb8db
 Section: Tweaks
 Description: Thanh tab kính nổi
  Thanh tab nổi bằng kính, viên thấu kính lỏng khi chạm giữ · Tự đổi sáng / tối theo nền.
@@ -1293,10 +1341,10 @@ Maintainer: PucPucPuc, JB, TaoJB
 Depends: roothide, ellekit, preferenceloader, firmware (>= 11.0)
 Suggests: preferenceloader
 Filename: ./debs/com.wave12.liquidtab_6.0.2-5_roothide_iphoneos-arm64e.deb
-Size: 209664
-MD5sum: 1464990e09903602aaa00d0a0abfb08c
-SHA1: 4529c851020de4eab99dcad1f835b3f071b61923
-SHA256: 702868bf948242c36ee72bd212e8c103c233fbf51c31eddd4b53a9f039d1c5d0
+Size: 209658
+MD5sum: 8dcea249ab14e24e51ba6697110443b5
+SHA1: 335ab7c5efda1a086337fcee979bdfc2daf7b280
+SHA256: d6e79e3be9ed61e0d9b4486062dfe8448664f6479bd17d9dee55764763302a77
 Section: Tweaks
 Description: Thanh tab kính nổi
  Thanh tab nổi bằng kính, viên thấu kính lỏng khi chạm giữ · Tự đổi sáng / tối theo nền.
@@ -1331,10 +1379,10 @@ Maintainer: PucPucPuc, TaoJB
 Depends: mobilesubstrate, preferenceloader, firmware (>= 11.0)
 Suggests: preferenceloader
 Filename: ./debs/com.wave12.morph26_6.0.40_rootful_iphoneos-arm.deb
-Size: 249254
-MD5sum: 72ea9236b1129341e87a1e9c42a63e1c
-SHA1: 9d23a974b198978fbd83303aa8912ccb1e667f49
-SHA256: df409bc5c85419c5ddd42d9fe6b8de8954d7e93d914b001d9e35edddb0597032
+Size: 249266
+MD5sum: e4b838b6e3b8ced965940eb076a4dda5
+SHA1: f232a4c6314f6641a967d8c55338d5efc1388031
+SHA256: aaa40e6990d4bfcc0a1d15050943f6ff7f7878596f02f19ad2b985ef3b7eb305
 Section: Tweaks
 Description: Animation đóng mở ứng dụng của iOS 26/27
  Mã nguồn port từ 2 tweak 26Ani và iOS 27 animation.
@@ -1350,10 +1398,10 @@ Maintainer: PucPucPuc, TaoJB
 Depends: roothide, ellekit, preferenceloader, firmware (>= 11.0)
 Suggests: preferenceloader
 Filename: ./debs/com.wave12.morph26_6.0.40_roothide_iphoneos-arm64e.deb
-Size: 249310
-MD5sum: 6c1abba0578b129f9975c8ac8f4c2863
-SHA1: 7f86a6b5f76fa4251f74cb5c2ab9c9fb25025713
-SHA256: 2902f5093c7724ec34f916941088969f8a5c2964a881c2c2f15980ffd51bcf0d
+Size: 249336
+MD5sum: ca81122504aaf9e1227f2f8d1a5bc3c8
+SHA1: d6263b577d5a2d6f5ba4a83b0712a987a9e8af2f
+SHA256: e9b303e7dac4e31faa1b8cf8895aab4adf8c005f78a48e6181774865c3a9c8e5
 Section: Tweaks
 Description: Animation đóng mở ứng dụng của iOS 26/27
  Mã nguồn port từ 2 tweak 26Ani và iOS 27 animation.
@@ -1369,10 +1417,10 @@ Maintainer: PucPucPuc, TaoJB
 Depends: mobilesubstrate, preferenceloader, firmware (>= 11.0)
 Suggests: preferenceloader
 Filename: ./debs/com.wave12.siri27_1.5.0_rootful_iphoneos-arm.deb
-Size: 203972
-MD5sum: d7f55c6eefa116a547f64a6674436111
-SHA1: ae01d2d069f4c717ffd8114de9b5a808408f5526
-SHA256: a3a9313d12d5f5193b340a9c1577ea2b5ca30ec13b186b3ee52c6d55fa0bc416
+Size: 203984
+MD5sum: b564657ec318a2b3d11b8f6b8941502f
+SHA1: 48f97644410175ebb66808e8b883c4dd96c0ab4b
+SHA256: ec9c24c7214b27fd98b417cb796a094befe2c9911da7de0fc6191d96e1d4ccd2
 Section: Tweaks
 Description: iOS 27 Siri AI cho iOS 12
 Author: PucPucPuc, TaoJB
@@ -1387,10 +1435,10 @@ Maintainer: PucPucPuc, TaoJB
 Depends: roothide, ellekit, preferenceloader, firmware (>= 11.0)
 Suggests: preferenceloader
 Filename: ./debs/com.wave12.siri27_1.5.0_roothide_iphoneos-arm64e.deb
-Size: 204066
-MD5sum: 3215aefc632c5264b32bc506ce9693f9
-SHA1: 77316b9eb8392dcf9b9338f56ea42738cf922052
-SHA256: 0f0e0a0b8e6b3134f78b41d3c9e7aa37d9a7ed51a1140e91880da289d803008c
+Size: 204038
+MD5sum: da24bf4840be9a7760b666188f0c5079
+SHA1: 66849278e63f20701eb6c5a8db326605b0a448f4
+SHA256: 1dd01add73ce25824cda0a2cc014e6f950ee095fd237612993fcabb1ca516ccf
 Section: Tweaks
 Description: iOS 27 Siri AI cho iOS 12
 Author: PucPucPuc, TaoJB
@@ -1422,10 +1470,10 @@ Architecture: iphoneos-arm64e
 Maintainer: PucPucPuc, TaoJB
 Depends: roothide, ellekit, preferenceloader, firmware (>= 11.0), com.wave12.unlockcode, com.wave12.unlockwave, com.wave12.morph26, com.wave12.liquidtab, com.wave12.home26, com.wave12.cc27, com.wave12.box26, com.wave12.wall26, com.wave12.dynafake
 Filename: ./debs/com.wave12.suite_6.1.34_roothide_iphoneos-arm64e.deb
-Size: 746
-MD5sum: 2c422060c280f2a2991f4b4ea1720909
-SHA1: c0a7c20727eafe2cdd016cd5380ab3b987a5b1a7
-SHA256: 7c3e5df40a4d38fa3b5c0ecc3c853c82b39a69f030a613af9b9b6d774e591015
+Size: 744
+MD5sum: 554c411b9b50e870c36b4aa069e0c943
+SHA1: 60203389eb984a7f5316b168dcca0b228f1d9bb1
+SHA256: 6c4c6016afcd42ab7176e6237a5474fd7af7d84a7de5621c5090e9019c3e6acf
 Section: Tweaks
 Description: Cài đủ 9 tweak của 2712 một lần
 Author: PucPucPuc, TaoJB
@@ -1453,10 +1501,10 @@ Architecture: iphoneos-arm
 Maintainer: PucPucPuc, TaoJB
 Depends: mobilesubstrate, preferenceloader, firmware (>= 11.0), com.wave12.unlockcode, com.wave12.unlockwave, com.wave12.morph26, com.wave12.liquidtab, com.wave12.home26, com.wave12.cc27, com.wave12.box26, com.wave12.wall26, com.wave12.dynafake
 Filename: ./debs/com.wave12.suite_6.1.34_rootful_iphoneos-arm.deb
-Size: 724
-MD5sum: 6f586485f00cce0320bf72057dc76b24
-SHA1: 27ce197c3bbcb845a012281e821e7723edbebe01
-SHA256: cd3e28850ba26f30ee8a7a840c983408dcf2dcceecfdf7a9a63378e6d50e9181
+Size: 720
+MD5sum: 01a4ca7e55476a1f4e847c89fa30c32a
+SHA1: c48bb224903076d06bb7c7fbfa374ab4eb29454c
+SHA256: 3e3fe1072a996cd03d658f0a27795138640d6edd2bf5d648c7e14aae196af083
 Section: Tweaks
 Description: Cài đủ 9 tweak của 2712 một lần
 Author: PucPucPuc, TaoJB
@@ -1489,10 +1537,10 @@ Maintainer: PucPucPuc, TaoJB
 Depends: mobilesubstrate, preferenceloader, firmware (>= 11.0)
 Suggests: preferenceloader
 Filename: ./debs/com.wave12.unlockcode_6.0.7_rootful_iphoneos-arm.deb
-Size: 205408
-MD5sum: fd160113ae9b18e3c359bd8bb272433a
-SHA1: 1632c07f47ded0b7a22285fc012576c0881abd72
-SHA256: 55b8ca58c0dc50e751c5fc0b7f3c95163ed0d5ff3e20b8c04d311d3a16792184
+Size: 205334
+MD5sum: 849780ed36df85d6aa36404172e54a18
+SHA1: f698f43a3ebc805c3923b96443d05bb8d13f0ffa
+SHA256: 942e5d6af074aae1dbdbe6c590982245143a4caaed83c0dd6a5c9d1bc63172cd
 Section: Tweaks
 Description: Phím mật khẩu nảy kiểu iOS 26
  Phím mã khóa nảy theo làn sóng khi chạm · Viền kính quanh từng phím.
@@ -1508,10 +1556,10 @@ Maintainer: PucPucPuc, TaoJB
 Depends: roothide, ellekit, preferenceloader, firmware (>= 11.0)
 Suggests: preferenceloader
 Filename: ./debs/com.wave12.unlockcode_6.0.7_roothide_iphoneos-arm64e.deb
-Size: 205496
-MD5sum: 008ac4f276d590d30d52ff35fd5dfe86
-SHA1: 1a88a00afa2ad4ade6305c3049509af94680fad2
-SHA256: fd5a15800af59b944c4e133e3ce85cfacb795a2e32283b99a2e88e1dd2846f4c
+Size: 205384
+MD5sum: 1298b1fe0958f99b5f427267161dfcf9
+SHA1: e247d4307082e0cabe43df9cf43203aca7042308
+SHA256: 521dbc759b2b0caff6f9885c92cefcd7a4b53a00209d28fdbabc931a6424c734
 Section: Tweaks
 Description: Phím mật khẩu nảy kiểu iOS 26
  Phím mã khóa nảy theo làn sóng khi chạm · Viền kính quanh từng phím.
@@ -1527,10 +1575,10 @@ Maintainer: PucPucPuc, JB, TaoJB
 Depends: roothide, ellekit, preferenceloader, firmware (>= 11.0)
 Suggests: preferenceloader
 Filename: ./debs/com.wave12.unlockwave_6.0.2-5_roothide_iphoneos-arm64e.deb
-Size: 205436
-MD5sum: 85e6226b5cb50b21a2f0770dababcb78
-SHA1: 10ef6b349f56af195ebbc50017b1e560776d9c48
-SHA256: 78363df30ba3865190e509aece644eb05168c30c685009f77522b79a4830fef3
+Size: 205438
+MD5sum: 70d1b5b23710b9410ad89d7cbfdb647f
+SHA1: 0e4209efc11dbf0170a4f4ea6d7c630d8cb5f3b8
+SHA256: 2b33ada0e8f59bc4c8a1eff47542e1a7d191cbb4bc6085b55fc9d318d40d388c
 Section: Tweaks
 Description: Hiệu ứng mở khóa lan từ tâm
  Mở khóa: icon bay ra theo làn sóng từ tâm màn hình · Thoát app về Home cũng chạy làn sóng.
@@ -1565,10 +1613,10 @@ Maintainer: PucPucPuc, JB, TaoJB
 Depends: mobilesubstrate, preferenceloader, firmware (>= 11.0)
 Suggests: preferenceloader
 Filename: ./debs/com.wave12.unlockwave_6.0.2-5_rootful_iphoneos-arm.deb
-Size: 205326
-MD5sum: 3bd569e46f38be0d4e7494b257c750c1
-SHA1: 543bf6275041bce3ace6df469f2834e9c339845e
-SHA256: cb22e4450ee1e15f0063a9828df920641ab897f9f3d88db93fee9fa4d2244fa4
+Size: 205340
+MD5sum: c12bf85857193ddb405cd46e1218c499
+SHA1: ff83668f5db8613c62957a9ae6944d0c52fba0a2
+SHA256: cc4dd686c926ab022105bfcc636db04dc994334afcce54c492556ce2c8f3278a
 Section: Tweaks
 Description: Hiệu ứng mở khóa lan từ tâm
  Mở khóa: icon bay ra theo làn sóng từ tâm màn hình · Thoát app về Home cũng chạy làn sóng.
@@ -1603,10 +1651,10 @@ Maintainer: PucPucPuc, TaoJB
 Depends: roothide, ellekit, preferenceloader, firmware (>= 11.0)
 Suggests: preferenceloader
 Filename: ./debs/com.wave12.wall26_1.0.7_roothide_iphoneos-arm64e.deb
-Size: 4433070
-MD5sum: ce813cbe24d5e7b2ec9ddb7c56b3316e
-SHA1: b57c38c5bae98fe2ad31145500f6e91b08435afd
-SHA256: 35d3310f1dd7c9cec8f2487aeaca08c6514e9a656a9b1a3c9e4242ef2fe6303b
+Size: 4433060
+MD5sum: 69795246b6499039edcc6374443dcf03
+SHA1: 53e67fa61e78c1ebc6c122ce4ecdc2d67ea598bf
+SHA256: 24052af806e99ea3859cc2f9f2fa4a293fed5be8624518ef6b077eb038830a36
 Section: Tweaks
 Description: Màn hình khóa vật thể che đồng hồ
  Còn vài lỗi, tách chưa thật mượt.
@@ -1622,10 +1670,10 @@ Maintainer: PucPucPuc, TaoJB
 Depends: mobilesubstrate, preferenceloader, firmware (>= 11.0)
 Suggests: preferenceloader
 Filename: ./debs/com.wave12.wall26_1.0.7_rootful_iphoneos-arm.deb
-Size: 4432692
-MD5sum: f608cc3eb602b1e28590766e35cc10fc
-SHA1: 2926bb43d0981aced7e24498450238c9c46e4748
-SHA256: 6e4bafe8ca38dc902e79e453b43dcb94ce91b9569b9cdf79a6f21277868bb6ce
+Size: 4432704
+MD5sum: 39c03d3037d60c36e25c0f3b5c99e492
+SHA1: 84cce5fbfd0ffbafb3dbf266b43b9b90f4335445
+SHA256: 8c4363cd0a3470654876c35407decd1b95c5e1bcb9f7e01b4c985e97dd83d260
 Section: Tweaks
 Description: Màn hình khóa vật thể che đồng hồ
  Còn vài lỗi, tách chưa thật mượt.
@@ -1658,10 +1706,10 @@ Architecture: iphoneos-arm
 Maintainer: CyPwn, TaoJB
 Depends: mobilesubstrate, preferenceloader, firmware (>= 11.0), ws.hbang.common
 Filename: ./debs/xyz.cypwn.lastlook_3.4k_rootful_iphoneos-arm.deb
-Size: 304700
-MD5sum: 8a9132f5069d0911324212cdffc384df
-SHA1: a86a410261f5eebfa208eaab921636f486659326
-SHA256: 944411ab4f3e6fc1ca3c1df51e6f1e6d4e5ebc4da1d8550bce25df9529c3fe62
+Size: 304654
+MD5sum: 9bb98632088904cca77fea54557b67ac
+SHA1: e2d6352c073aba6c9c5ee3dc2028fc94e525d920
+SHA256: accae93d407816c6e5c9ec404d867e26afc980b6814f410e9bdbb4945c1d6094
 Section: Tweaks
 Description: An AOD tweak that feels stock, with endless possibilities!
 Author: AnthoPak, TaoJB
@@ -1676,10 +1724,10 @@ Architecture: iphoneos-arm64e
 Maintainer: CyPwn, TaoJB
 Depends: roothide, ellekit, preferenceloader, firmware (>= 11.0), ws.hbang.common
 Filename: ./debs/xyz.cypwn.lastlook_3.4k_roothide_iphoneos-arm64e.deb
-Size: 304750
-MD5sum: 77910e14852957f8f61a076923f9eb82
-SHA1: 9493636faae20164d4a0b43649c8aee9a6b2da83
-SHA256: 1b3528cb467e8faf66b943f1562ffbc19e6b9840ff492b7d7fb0df6bed0db920
+Size: 304776
+MD5sum: 415994ae5ed294e452dcfa820da212d2
+SHA1: 98c8364753b4b7344ed299916be53bc45ea11c32
+SHA256: 059e15a4b18f7741ce0404eea15f17fe6a5206d6f8043e72a0e01f7dc35d7c80
 Section: Tweaks
 Description: An AOD tweak that feels stock, with endless possibilities!
 Author: AnthoPak, TaoJB
@@ -1696,10 +1744,10 @@ Depends: mobilesubstrate, preferenceloader, firmware (>= 11.0), coreutils, dpkg,
 Conflicts: org.coolstar.sileo
 Provides: org.coolstar.sileo
 Filename: ./debs/xyz.cypwn.sileo_2.5.5-5_rootful_iphoneos-arm.deb
-Size: 3140096
-MD5sum: 95ac0e0554d2965938dfa1b0837f1857
-SHA1: 75781f10960007f34e42c43ff7bc231497de70e0
-SHA256: aebf8506767fd0d6cfca00550c79b1d2be1efec1de938a79cb58d9b466221009
+Size: 3140060
+MD5sum: 968a63115d9594cb73cd2cc450e15429
+SHA1: b70299c739f9d891a5effbd6d6e9674d61486fa8
+SHA256: 61abae4ac94a3f1806e6617893323e60226b922c27de3339d603e9278f13c1e4
 Section: Packaging
 Description: A modern APT package manager frontend.
  - ****`--- New in 2.5.5 ---`****
@@ -1816,10 +1864,10 @@ Depends: roothide, ellekit, preferenceloader, firmware (>= 11.0), coreutils, dpk
 Conflicts: org.coolstar.sileo
 Provides: org.coolstar.sileo
 Filename: ./debs/xyz.cypwn.sileo_2.5.5-5_roothide_iphoneos-arm64e.deb
-Size: 3140124
-MD5sum: 494cc5a1be42f259d77b81ad4e96772a
-SHA1: 5eb2b8c065f868c5d6795d2a2eeeddbdfe11e36f
-SHA256: 3f43a1c4a70b26ea0c7844223d8cce0be6ae5fc32dea6565ef9faaea7199ff53
+Size: 3140108
+MD5sum: b7a7c34b81427c903bf5521b594b7885
+SHA1: 520f647cae47c76eda6b98949e44a3d987e79e55
+SHA256: 6e303b0c149c2febe57616c3f5a7162e2d2c8d385fb14176c85d1f81b2a3bcef
 Section: Packaging
 Description: A modern APT package manager frontend.
  - ****`--- New in 2.5.5 ---`****
@@ -1876,10 +1924,10 @@ Depends: mobilesubstrate, preferenceloader, firmware (>= 11.0), gawk, gzip, libc
 Replaces: emt.paisseon.xinamine
 Provides: emt.paisseon.xinamine (= 99)
 Filename: ./debs/xyz.cypwn.xinam1ne_2.6-8_rootful_iphoneos-arm.deb
-Size: 1956844
-MD5sum: c5749e7cb6af55f7507eb00645f2a6e1
-SHA1: 97202abf956e2d9caed0a255508fc145c809cef5
-SHA256: 01abd51fcf364cee597ce967ed6fa4f0dc6d4a52dbbd3cc1d8ef02622b94d7ac
+Size: 1956866
+MD5sum: f3d30844458dd04617a74b1b71b481fa
+SHA1: 4a0664f0b688d664a5243e68a17105ac336e427e
+SHA256: eb02ba41595b3821dbea918d9060b89bb0ce948ae62cef7a68d76281da715967
 Section: Utilities
 Description: Xinamine Official All-in-One bundle. Convert rootful tweaks to rootless (and rootless to rootful) with ease using the Xinam1nePatcher in Filza or use the included Xinaf1re app.
 Author: Paisseon, Sudo, NoW4U2Kid, Kixrd, TaoJB
@@ -1894,10 +1942,10 @@ Depends: roothide, ellekit, preferenceloader, firmware (>= 11.0), gawk, gzip, li
 Replaces: emt.paisseon.xinamine
 Provides: emt.paisseon.xinamine (= 99)
 Filename: ./debs/xyz.cypwn.xinam1ne_2.6-8_roothide_iphoneos-arm64e.deb
-Size: 1961308
-MD5sum: bf3fb4170341c3b4e9f4164b5916cea2
-SHA1: 0d33e0ce96eb60029064c85a563b955b964c881c
-SHA256: 7551fafd0252fe1157ce04c32205fd536ec0c019b585f746ce5e2928c868cd3c
+Size: 1960872
+MD5sum: 5f3a6fb47565819295456aceafd5d549
+SHA1: 6849f549a3582d9bbda3f41719db782f70e23c14
+SHA256: 33da607f0e63da1b4d547d57909136dbe8bc1738a6ab726cf55fa5865d541ec2
 Section: Utilities
 Description: Xinamine Official All-in-One bundle. Convert rootful tweaks to rootless (and rootless to rootful) with ease using the Xinam1nePatcher in Filza or use the included Xinaf1re app.
 Author: Paisseon, Sudo, NoW4U2Kid, Kixrd, TaoJB
